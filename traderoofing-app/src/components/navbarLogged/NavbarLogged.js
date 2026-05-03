@@ -5,7 +5,7 @@ import {NavLink, useNavigate} from 'react-router-dom';
 import Global from '../Global';
 import axios from 'axios';
 import Swal from 'sweetalert2';
-import tfLogoSvg from '../../assets/images/tf-logo.svg';
+import tfLogoSvg from '../../assets/images/logo.svg';
 import { Button } from '@mui/material';
 
 const  NavbarLogged= ({user3}) => {

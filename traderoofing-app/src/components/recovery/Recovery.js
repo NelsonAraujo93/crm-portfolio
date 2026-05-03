@@ -8,7 +8,7 @@ import Button from '@mui/material/Button';
 
 
 //images
-import tfLogoSvg from '../../assets/images/tf-logo.svg';
+import tfLogoSvg from '../../assets/images/logo.svg';
 import bgMosaico from '../../assets/images/bg-mosaico.png';
 import Global from '../Global';
 

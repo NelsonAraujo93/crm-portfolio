@@ -9,7 +9,7 @@ import {NavLink, Navigate } from 'react-router-dom';
 
 
 //images
-import tfLogoSvg from '../../assets/images/tf-logo.svg';
+import tfLogoSvg from '../../assets/images/logo.svg';
 import bgMosaico from '../../assets/images/bg-mosaico.png';
 
 class Login extends Component{

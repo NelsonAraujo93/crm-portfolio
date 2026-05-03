@@ -7,7 +7,7 @@ import TextField from '@mui/material/TextField';
 import Button from '@mui/material/Button';
 
 
-import tfLogoSvg from '../../assets/images/tf-logo.svg';
+import tfLogoSvg from '../../assets/images/logo.svg';
 import { useNavigate } from 'react-router-dom';
 
 

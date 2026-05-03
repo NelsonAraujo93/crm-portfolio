@@ -11,7 +11,7 @@ import {NavLink, Navigate, useNavigate, Link } from 'react-router-dom';
 
 
 //images
-import tfLogoSvg from '../../assets/images/tf-logo.svg';
+import tfLogoSvg from '../../assets/images/logo.svg';
 import bgMosaico from '../../assets/images/bg-mosaico.png';
 import { Checkbox, FormControlLabel } from '@mui/material';
 import Global from '../Global';
@@ -124,11 +124,11 @@ const Register =()=>{
                             </div>
                             <div className="form-group">
                                 <FormControlLabel control={<Checkbox value={checkRef} />} label="I have read and agree to " />
-                                <a href="https://traderoofing.com/terms-conditions/" target="_blank">Terms and Conditions</a>
+                                <a href="/terms-conditions" target="_blank">Terms and Conditions</a>
                             </div>
                             <div className="form-group">
                                 <ReCAPTCHA
-                                    sitekey="6LebDH0iAAAAALJeGD2aSx1YWFKL3Zh7Yo-gM8bG"
+                                    sitekey={process.env.REACT_APP_RECAPTCHA_SITE_KEY}
                                     onChange={onChange}
                                 />
                             </div>

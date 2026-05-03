@@ -1,7 +1,7 @@
 import './Navbar.css';
 import React, {Component} from 'react';
 import {NavLink} from 'react-router-dom';
-import tfLogoSvg from '../../assets/images/tf-logo.svg';
+import tfLogoSvg from '../../assets/images/logo.svg';
 
 const  Navbar= () => {
 
@@ -15,9 +15,9 @@ const  Navbar= () => {
                 <div className="navbarContent">
                     <div className='back-trade'>
                         <a
-                            href='https://traderoofing.com/'
+                            href='/'
                         >
-                            {'< '}Go back to main page www.traderoofing.com
+                            {'< '}Go back to main page
                         </a>
                     </div>
                     <div className='login-header-container'>

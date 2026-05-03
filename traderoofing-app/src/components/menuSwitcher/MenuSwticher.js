@@ -1003,7 +1003,7 @@ const MenuSwitcher = ({option, user, switchOption, menuController,verify}) =>{
                                                 variant="contained"
                                                 onClick={()=>{
                                                     downloadGallery.map((item, i) => (
-                                                        saveAs(item,'traderoofing-webapp'+new Date()+'.jpeg')
+                                                        saveAs(item,'crm-image-'+new Date()+'.jpeg')
                                                     ))
                                                 
                                                 }}
@@ -1490,7 +1490,7 @@ const MenuSwitcher = ({option, user, switchOption, menuController,verify}) =>{
                                                 variant="contained"
                                                 onClick={()=>{
                                                     downloadGallery.map((item, i) => (
-                                                        saveAs(item,'traderoofing-webapp'+new Date()+'.jpeg')
+                                                        saveAs(item,'crm-image-'+new Date()+'.jpeg')
                                                     ))
                                                 
                                                 }}
@@ -1976,7 +1976,7 @@ const MenuSwitcher = ({option, user, switchOption, menuController,verify}) =>{
                                                 variant="contained"
                                                 onClick={()=>{
                                                     downloadGallery.map((item, i) => (
-                                                        saveAs(item,'traderoofing-webapp'+new Date()+'.jpeg')
+                                                        saveAs(item,'crm-image-'+new Date()+'.jpeg')
                                                     ))
                                                 
                                                 }}
@@ -2382,7 +2382,7 @@ const MenuSwitcher = ({option, user, switchOption, menuController,verify}) =>{
                                                 variant="contained"
                                                 onClick={()=>{
                                                     downloadGallery.map((item, i) => (
-                                                        saveAs(item,'traderoofing-webapp'+new Date()+'.jpeg')
+                                                        saveAs(item,'crm-image-'+new Date()+'.jpeg')
                                                     ))
                                                 
                                                 }}
@@ -2803,7 +2803,7 @@ const MenuSwitcher = ({option, user, switchOption, menuController,verify}) =>{
                                                 variant="contained"
                                                 onClick={()=>{
                                                     downloadGallery.map((item, i) => (
-                                                        saveAs(item,'traderoofing-webapp'+new Date()+'.jpeg')
+                                                        saveAs(item,'crm-image-'+new Date()+'.jpeg')
                                                     ))
                                                 
                                                 }}
@@ -6377,7 +6377,7 @@ const MenuSwitcher = ({option, user, switchOption, menuController,verify}) =>{
                                                 disabled={prodDisabled}
                                                 onClick={()=>{
                                                     downloadGallery.map((item, i) => (
-                                                        saveAs(item,'traderoofing-webapp'+new Date()+'.jpeg')
+                                                        saveAs(item,'crm-image-'+new Date()+'.jpeg')
                                                     ))
                                                 
                                                 }}
@@ -7337,7 +7337,7 @@ const MenuSwitcher = ({option, user, switchOption, menuController,verify}) =>{
                                                 variant="contained"
                                                 onClick={()=>{
                                                     downloadGallery.map((item, i) => (
-                                                        saveAs(item,'traderoofing-webapp'+new Date()+'.jpeg')
+                                                        saveAs(item,'crm-image-'+new Date()+'.jpeg')
                                                     ))
                                                 
                                                 }}
@@ -7926,7 +7926,7 @@ const MenuSwitcher = ({option, user, switchOption, menuController,verify}) =>{
                                                         variant="contained"
                                                         onClick={()=>{
                                                             downloadGallery.map((item, i) => (
-                                                                saveAs(item,'traderoofing-webapp'+new Date()+'.jpeg')
+                                                                saveAs(item,'crm-image-'+new Date()+'.jpeg')
                                                             ))
                                                         
                                                         }}
@@ -8464,7 +8464,7 @@ const MenuSwitcher = ({option, user, switchOption, menuController,verify}) =>{
                                         className="cancelBtn" 
                                         variant="contained"
                                         onClick={()=>{
-                                            saveAs(zoomImage,'traderoofing-webapp'+new Date()+'.jpeg')
+                                            saveAs(zoomImage,'crm-image-'+new Date()+'.jpeg')
                                         }}
                                     >
                                         Download
@@ -8481,7 +8481,7 @@ const MenuSwitcher = ({option, user, switchOption, menuController,verify}) =>{
                                 {
                                     slidersList!==0&&
                                     <div className="slider-container">
-                                        <div className="main-b-title"> What is new in Trade Roofing App</div>
+                                        <div className="main-b-title"> What is new in CRM App</div>
                                         <Carousel 
                                             className='Carousel always-show'
                                             indicators={true}
@@ -8651,7 +8651,7 @@ const MenuSwitcher = ({option, user, switchOption, menuController,verify}) =>{
                                             className="cancelBtn" 
                                             variant="contained"
                                             onClick={()=>{
-                                                saveAs(zoomImage,'traderoofing-webapp'+new Date()+'.jpeg')
+                                                saveAs(zoomImage,'crm-image-'+new Date()+'.jpeg')
                                             }}
                                         >
                                             Download
@@ -8705,7 +8705,7 @@ const MenuSwitcher = ({option, user, switchOption, menuController,verify}) =>{
                                         className="cancelBtn" 
                                         variant="contained"
                                         onClick={()=>{
-                                            saveAs(zoomImage,'traderoofing-webapp'+new Date()+'.jpeg')
+                                            saveAs(zoomImage,'crm-image-'+new Date()+'.jpeg')
                                         }}
                                     >
                                         Download
@@ -8820,7 +8820,7 @@ const MenuSwitcher = ({option, user, switchOption, menuController,verify}) =>{
                                     className="cancelBtn" 
                                     variant="contained"
                                     onClick={()=>{
-                                        saveAs(zoomImage,'traderoofing-webapp'+new Date()+'.jpeg')
+                                        saveAs(zoomImage,'crm-image-'+new Date()+'.jpeg')
                                     }}
                                 >
                                     Download
@@ -9036,7 +9036,7 @@ const MenuSwitcher = ({option, user, switchOption, menuController,verify}) =>{
                             <div className="sales content-info">
                                 <div className="email-data">
                                     <div className="data-label">Send us an email</div>
-                                    <div className="data-content">contact@traderoofing.com</div>
+                                    <div className="data-content">contact@example.com</div>
                                     <div className="svg-container">
                                         <img src={dollarSvg}></img>
                                     </div>
@@ -9048,7 +9048,7 @@ const MenuSwitcher = ({option, user, switchOption, menuController,verify}) =>{
                             <div className="production content-info">
                                 <div className="email-data">
                                     <div className="data-label">Send us an email</div>
-                                    <div className="data-content">production@traderoofing.com</div>
+                                    <div className="data-content">production@example.com</div>
                                     <div className="svg-container">
                                         <img src={engineSvg}></img>
                                     </div>
@@ -9060,7 +9060,7 @@ const MenuSwitcher = ({option, user, switchOption, menuController,verify}) =>{
                             <div className="accounting content-info">
                                 <div className="email-data">
                                     <div className="data-label">Send us an email</div>
-                                    <div className="data-content">accounting@traderoofing.com</div>
+                                    <div className="data-content">accounting@example.com</div>
                                     <div className="svg-container">
                                         <img src={calculatorSvg}></img>
                                     </div>
@@ -9072,7 +9072,7 @@ const MenuSwitcher = ({option, user, switchOption, menuController,verify}) =>{
                             <div className="phone content-info">
                                 <div className="email-data">
                                     <div className="phone-contact-label">
-                                        <a href='tel:2063398545'> {'(206) 339-8545'}</a>
+                                        <a href='tel:0000000000'> {'(000) 000-0000'}</a>
                                     </div>
                                     <div className="svg-container phone">
                                         <img src={phoneSvg}></img>
@@ -9344,7 +9344,7 @@ const MenuSwitcher = ({option, user, switchOption, menuController,verify}) =>{
                                             className="cancelBtn" 
                                             variant="contained"
                                             onClick={()=>{
-                                                saveAs(zoomImage,'traderoofing-webapp'+new Date()+'.jpeg')
+                                                saveAs(zoomImage,'crm-image-'+new Date()+'.jpeg')
                                             }}
                                         >
                                             Download
@@ -9647,7 +9647,7 @@ const MenuSwitcher = ({option, user, switchOption, menuController,verify}) =>{
                                     className="cancelBtn" 
                                     variant="contained"
                                     onClick={()=>{
-                                        saveAs(zoomImage,'traderoofing-webapp'+new Date()+'.jpeg')
+                                        saveAs(zoomImage,'crm-image-'+new Date()+'.jpeg')
                                     }}
                                 >
                                     Download

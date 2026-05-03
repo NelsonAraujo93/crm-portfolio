@@ -7,7 +7,7 @@ import BackIcon from '../../assets/svg/backIcon'
 import { AdapterDateFns } from "@mui/x-date-pickers/AdapterDateFns";
 
 
-import tfLogoSvg from '../../assets/images/tf-logo.svg';
+import tfLogoSvg from '../../assets/images/logo.svg';
 import bgMosaico from '../../assets/images/bg-mosaico.png';
 import ReCAPTCHA from 'react-google-recaptcha';
 import NavbarLogged from '../navbarLogged/NavbarLogged';

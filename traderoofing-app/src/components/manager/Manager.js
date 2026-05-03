@@ -18,7 +18,7 @@ import Navbar from "../navbar/Navbar";
 import NavbarLogged from "../navbarLogged/NavbarLogged";
 import { CircularProgress, Button } from "@mui/material";
 import Swal from 'sweetalert2';
-import tfLogoSvg from '../../assets/images/tf-logo.svg';
+import tfLogoSvg from '../../assets/images/logo.svg';
 const socket=io(Global.ws);
 const Manager = (props) => {
     const [user2, setUser2] = useState(null);
@@ -311,9 +311,9 @@ const Manager = (props) => {
                                     </div>
                                     <div className='back-trade'>
                                         <a
-                                            href='https://traderoofing.com/'
+                                            href='/'
                                         >
-                                            {'< '}Go back to main page www.traderoofing.com
+                                            {'< '}Go back to main page
                                         </a>
                                     </div>
                                 </div>
@@ -360,9 +360,9 @@ const Manager = (props) => {
                                     </div>
                                     <div className='back-trade'>
                                         <a
-                                            href='https://traderoofing.com/'
+                                            href='/'
                                         >
-                                            {'< '}Go back to main page www.traderoofing.com
+                                            {'< '}Go back to main page
                                         </a>
                                     </div>
                                 </div>
@@ -418,9 +418,9 @@ const Manager = (props) => {
 
                                     <div className='back-trade'>
                                         <a
-                                            href='https://traderoofing.com/'
+                                            href='/'
                                         >
-                                            {'< '}Go back to main page www.traderoofing.com
+                                            {'< '}Go back to main page
                                         </a>
                                     </div>
                                 </div>

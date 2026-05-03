@@ -13,8 +13,8 @@ import {NavLink, Navigate } from 'react-router-dom';
 
 
 //images
-import tfLogo from '../../assets/images/tf-logo.png';
-import tfLogoSvg from '../../assets/images/tf-logo.svg';
+import tfLogo from '../../assets/images/logo.png';
+import tfLogoSvg from '../../assets/images/logo.svg';
 import bgMosaico from '../../assets/images/bg-mosaico.png';
 
 

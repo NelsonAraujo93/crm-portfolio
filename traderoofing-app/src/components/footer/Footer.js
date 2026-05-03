@@ -4,7 +4,7 @@ import {NavLink} from 'react-router-dom';
 import { Button } from '@mui/material';
 import IconButton from '@mui/material/IconButton';
 
-import tfLogoSvg from '../../assets/images/tf-logo.svg';
+import tfLogoSvg from '../../assets/images/logo.svg';
 import FacebookIcon from '@mui/icons-material/Facebook';
 import LinkedinIcon from '@mui/icons-material/LinkedIn';
 
@@ -19,32 +19,32 @@ const Footer =() =>{
                     <div className="socialFooter">
                         <div className='social-logo-container'>
                             <div className="esaMulticolorLogo">
-                                <img src={tfLogoSvg} alt="Logo trade roofing" />
+                                <img src={tfLogoSvg} alt="Company logo" />
                             </div>
                             <div className="socialIcons">
                                 <IconButton
-                                    href='https://www.facebook.com/traderoofing/'
+                                    href='#'
                                 ><FacebookIcon sx={{ color: '#aa9461' }} /></IconButton>
                                 <IconButton
-                                    href='https://www.linkedin.com/company/trade-roofing/'
+                                    href='#'
                                 ><LinkedinIcon  sx={{ color: '#aa9461' }} /></IconButton>
                             </div>
                         </div>
                         <div className="footer-label-bold">
-                            © 2023 Trade Roofing. All rights reserved.
+                            © {new Date().getFullYear()} CRM App. All rights reserved.
                         </div>
                     </div>
                     <div className="legalFooter">
                         <div className='footer-label-regular'>Do not hesitate to call us:</div>
                         <div className="footer-label-bold">
-                            <a href='tel:2063398545'> {'(206) 339-8545'}</a>
+                            <a href='tel:0000000000'> {'(000) 000-0000'}</a>
                         </div>
-                       
+
                     </div>
                     <div className="usFooter">
                         <div className='footer-label-regular'>Send us an email:</div>
                         <div className="footer-label-bold">
-                            contact@traderoofing.com
+                            contact@example.com
                         </div>
                        
                     </div>
