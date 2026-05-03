@@ -8,8 +8,9 @@ import axios from 'axios';
 import { DatePicker } from '@mui/x-date-pickers/DatePicker';
 import {io} from 'socket.io-client';
 import Swal from "sweetalert2";
-import { Calendar, momentLocalizer } from 'react-big-calendar';
-import moment from 'moment';
+import { Calendar, dateFnsLocalizer } from 'react-big-calendar';
+import { parse, startOfWeek, getDay } from 'date-fns';
+import { enUS } from 'date-fns/locale';
 import BackIcon from '../../assets/svg/backIcon';
 import GoIcon from '../../assets/svg/goIcon';
 import dollarSvg from '../../assets/svg/dollar.svg';
@@ -29,7 +30,7 @@ import { saveAs } from 'file-saver';
 import DeleteIcon from '@mui/icons-material/Delete';
 import PictureAsPdfIcon from '@mui/icons-material/PictureAsPdf';
 
-const localizer = momentLocalizer(moment);
+const localizer = dateFnsLocalizer({ format, parse, startOfWeek, getDay, locales: { 'en-US': enUS } });
 const theme= createTheme({
     components:{
         MuiSlider:{
