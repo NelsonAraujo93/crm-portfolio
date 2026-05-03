@@ -1,0 +1,7 @@
+
+node_modules
+Api/
+Api2
+.env
+uploads/images/*
+uploads/invoices/*
